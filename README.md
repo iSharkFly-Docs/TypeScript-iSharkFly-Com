@@ -7,7 +7,7 @@
 - [在线部署版本](https://typescript.ossez.com/)
 - [GitHub 仓库地址][GitHub]
 - [HoneyMoose](https://github.com/honeymoose)
-- 构建工具 [docsify]
+- 构建工具 [VitePress]
 
 因为项目更新的需要，目前参与的一个项目都是使用 [TypeScript] 和 [Ts.ED] 来进行开发的。
 本来想说服项目组使用 Spring 的全 Java 技术栈来做，但是项目组方面还是坚持要使用 NodeJS。
@@ -53,7 +53,7 @@
 [GitHub]: https://github.com/cwiki-us-docs/typescript-docs-cn
 [TypeScript]: http://www.typescriptlang.org/
 [Ts.ED]: https://tsed.io/
-[docsify]: https://docsify.js.org/#/
+[VitePress]: https://vitepress.dev/
 [Handbook]: http://www.typescriptlang.org/docs/handbook/basic-types.html
 [中文手册]: https://zhongsp.gitbook.io/typescript-handbook/
 [ECMAScript 6 入门]: http://es6.ruanyifeng.com/

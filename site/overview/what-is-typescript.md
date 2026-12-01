@@ -143,15 +143,15 @@ TypeScript 与 JavaScript 是共存的。这意味着如果你有一个使用 Ja
 
 事实上，就算你从来没学习过 TypeScript，你也可能已经在不知不觉中使用到了 TypeScript——在 VSCode 编辑器中编写 JavaScript 时，代码补全和接口提示等功能就是通过 TypeScript Language Service 实现的<sup>[[7]](#link-7)</sup>：
 
-![what-is-typescript-vscode](../assets/what-is-typescript-vscode.png)
+![what-is-typescript-vscode](./_images/what-is-typescript-vscode.png)
 
 一些第三方库原生支持了 TypeScript，在使用时就能获得代码补全了，比如 Vue 3.0<sup>[[8]](#link-8)</sup>：
 
-![what-is-typescript-vue](../assets/what-is-typescript-vue.png)
+![what-is-typescript-vue](./_images/what-is-typescript-vue.png)
 
 有一些第三方库原生不支持 TypeScript，但是可以通过安装社区维护的类型声明库<sup>[[9]](#link-9)</sup>（比如通过运行 `npm install --save-dev @types/react` 来安装 React 的类型声明库）来获得代码补全能力——不管是在 JavaScript 项目中还是在 TypeScript 中项目中都是支持的：
 
-![what-is-typescript-react](../assets/what-is-typescript-react.png)
+![what-is-typescript-react](./_images/what-is-typescript-react.png)
 
 TypeScript 的发展已经深入到前端社区的方方面面了，任何规模的项目都或多或少得到了 TypeScript 的支持。
 同时 TypeScript 也能够帮助解决 JavaScript 诟病的问题。
