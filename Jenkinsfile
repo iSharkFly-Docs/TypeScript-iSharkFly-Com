@@ -15,9 +15,10 @@ pipeline {
         PRJ_NAME = 'typescript-isharkfly-com'
         // 显式指定 wrangler 配置文件
         WRANGLER_CONFIG = 'wrangler.jsonc'
-        // 文档工具链单独安装在 .vitepress/node_modules（与 Angular-iSharkFly-Com 保持一致）
-        DOCS_TOOLS = '.vitepress/node_modules'
-        WRANGLER = '.vitepress/node_modules/.bin/wrangler'
+        // 文档工具链（package.json）安装在项目根目录 node_modules：
+        // site/ 下的页面编译后会 import vue，需要能从项目根目录向上解析到 vue
+        DOCS_TOOLS = 'node_modules'
+        WRANGLER = 'node_modules/.bin/wrangler'
         // 发布到线上的分支
         RELEASE_BRANCH = 'main'
         // Cloudflare API Token（Jenkins Secret text 凭据，需要 Workers Scripts:Edit 权限）
@@ -44,11 +45,10 @@ pipeline {
 
         stage('Install') {
             steps {
-                // 只安装文档工具链
+                // 按 package.json 安装文档工具链（vitepress、vue、wrangler）
                 sh '''
                     set -eu
-                    npm install --prefix .vitepress --no-save --no-package-lock --no-audit --no-fund \
-                      vitepress@1.6.3 vue@3.5.13 wrangler@4.164.0
+                    npm install --no-package-lock --no-audit --no-fund
                 '''
             }
         }

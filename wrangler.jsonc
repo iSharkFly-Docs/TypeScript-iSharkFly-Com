@@ -1,5 +1,5 @@
 {
-  "$schema": "./.vitepress/node_modules/wrangler/config-schema.json",
+  "$schema": "./node_modules/wrangler/config-schema.json",
   // VitePress 纯静态站点，使用 Cloudflare Workers Static Assets 托管（无 Worker 脚本）
   "name": "typescript-isharkfly-com",
   "compatibility_date": "2026-06-25",
