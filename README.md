@@ -20,6 +20,18 @@
 - 向作者 [提交 issue](https://github.com/cwiki-us-docs/typescript-docs-cn) 
 - 欢迎直接提交 pull-request 参与贡献
 
+## 官方文档
+
+站点中的「官方文档」（`site/docs/`）导入自 TypeScript 官方文档仓库 [microsoft/TypeScript-website](https://github.com/microsoft/TypeScript-website)
+（`packages/documentation/copy/en`），保持英文原文，未进行翻译。导入的版本记录在 `scripts/upstream.json` 中。
+
+更新官方文档：
+
+```bash
+git clone --depth 1 https://github.com/microsoft/TypeScript-website.git ../TypeScript-website
+node scripts/import-typescript-website.mjs ../TypeScript-website
+```
+
 ## 关于 TypeScript
 
 [TypeScript] 是 JavaScript 的一个超集，主要提供了**类型系统**和**对 ES6 的支持**，它由 Microsoft 开发，代码[开源于 GitHub](https://github.com/Microsoft/TypeScript) 上。
