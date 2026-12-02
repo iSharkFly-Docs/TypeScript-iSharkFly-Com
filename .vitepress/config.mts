@@ -1,5 +1,11 @@
+import fs from 'node:fs';
 import { defineConfig, type DefaultTheme } from 'vitepress';
 
+// Sidebar of the official documentation, written by scripts/import-typescript-website.mjs.
+const docsSidebar: DefaultTheme.SidebarItem[] = JSON.parse(
+  fs.readFileSync(new URL('../scripts/nav.json', import.meta.url), 'utf8'));
+
+const UPSTREAM_REPO_URL = 'https://github.com/microsoft/TypeScript-website';
 const FORUM_URL = 'https://www.isharkfly.com/';
 const REPO_URL = 'https://src.sharkdat.com/iSharkFly-Docs/TypeScript-iSharkFly-Com';
 
@@ -15,7 +21,7 @@ function isharkflyNav(): DefaultTheme.NavItem {
   };
 }
 
-const sidebar: DefaultTheme.Sidebar = [
+const guideSidebar: DefaultTheme.SidebarItem[] = [
   {
     text: 'TypeScript 文档手册',
     items: [
@@ -91,11 +97,15 @@ export default defineConfig({
   themeConfig: {
     logo: 'https://www.typescriptlang.org/favicon-32x32.png',
     nav: [
-      { text: '文档', link: '/overview/', activeMatch: '^/overview/' },
+      { text: '官方文档', link: '/docs/handbook/intro', activeMatch: '^/docs/' },
+      { text: '简介', link: '/overview/', activeMatch: '^/overview/' },
       { text: '关于', link: '/about', activeMatch: '^/(about|contact)' },
       isharkflyNav(),
     ],
-    sidebar,
+    sidebar: {
+      '/docs/': docsSidebar,
+      '/': guideSidebar,
+    },
     search: {
       provider: 'local',
       options: { translations: zhSearchText },
@@ -115,7 +125,7 @@ export default defineConfig({
       linkText: '返回首页',
     },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/microsoft/TypeScript' },
+      { icon: 'github', link: UPSTREAM_REPO_URL },
     ],
     footer: {
       message: '本书采用「保持署名—非商用」创意共享 4.0 许可证。',
