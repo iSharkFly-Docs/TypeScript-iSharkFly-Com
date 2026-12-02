@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Do's and Don'ts"
 description: "Recommendations for writing d.ts files"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Do's and Don'ts.md"

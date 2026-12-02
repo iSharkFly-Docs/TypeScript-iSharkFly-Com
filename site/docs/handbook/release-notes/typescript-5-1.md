@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "TypeScript 5.1"
 description: "TypeScript 5.1 Release Notes"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/release-notes/TypeScript 5.1.md"

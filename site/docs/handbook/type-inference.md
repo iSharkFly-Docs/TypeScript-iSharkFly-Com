@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Type Inference"
 description: "How code flow analysis works in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Type Inference.md"

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Classes"
 description: "How classes work in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Classes.md"

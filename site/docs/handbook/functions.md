@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Functions"
 description: "How to add types to a function"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v1/Functions.md"

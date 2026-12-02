@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Consumption"
 description: "How to download d.ts files for your project"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Consumption.md"

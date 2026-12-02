@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Nightly Builds"
 description: "How to use a nightly build of TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/Nightly Builds.md"

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Typeof Type Operator"
 description: "Using the typeof operator in type contexts."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/Typeof Type Operator.md"

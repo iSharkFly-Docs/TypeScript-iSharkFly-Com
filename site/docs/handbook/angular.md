@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Angular"
 description: "Using Angular with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/Angular.md"

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Keyof Type Operator"
 description: "Using the keyof operator in type contexts."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/Keyof Type Operator.md"

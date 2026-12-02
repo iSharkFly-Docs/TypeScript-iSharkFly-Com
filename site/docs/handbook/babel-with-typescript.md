@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Using Babel with TypeScript"
 description: "How to create a hybrid Babel + TypeScript project"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/Babel with TypeScript.md"

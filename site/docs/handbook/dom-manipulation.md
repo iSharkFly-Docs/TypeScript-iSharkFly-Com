@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "DOM Manipulation"
 description: "Using the DOM with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/DOM Manipulation.md"

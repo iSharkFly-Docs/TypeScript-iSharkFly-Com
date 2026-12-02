@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Gulp"
 description: "Using TypeScript with Gulp"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/Gulp.md"

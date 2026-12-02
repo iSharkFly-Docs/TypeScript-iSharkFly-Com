@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Declaration Reference"
 description: "How to create a d.ts file for a module"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/By Example.md"

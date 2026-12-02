@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Configuring Watch"
 description: "How to configure the watch mode of TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/project-config/Configuring Watch.md"

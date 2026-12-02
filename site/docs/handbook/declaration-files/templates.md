@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Templates"
 description: "Different d.ts module template examples"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Templates.md"

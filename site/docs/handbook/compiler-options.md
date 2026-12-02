@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "tsc CLI Options"
 description: "A very high-level overview of the CLI compiler options for tsc"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/project-config/Compiler Options.md"

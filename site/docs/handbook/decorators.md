@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Decorators"
 description: "TypeScript Decorators overview"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Decorators.md"

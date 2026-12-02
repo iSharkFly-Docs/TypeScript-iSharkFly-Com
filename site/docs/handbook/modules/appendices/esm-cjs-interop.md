@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Modules - ESM/CJS Interoperability"
 description: "A detailed look at interoperability between ES modules and CommonJS modules"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/modules-reference/appendices/ESM-CJS-Interop.md"

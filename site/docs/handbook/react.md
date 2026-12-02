@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "React"
 description: "Links to learn about TypeScript and React"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/React.md"

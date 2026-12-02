@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Introduction"
 description: "How to write a high-quality TypeScript Declaration (d.ts) file"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Introduction.md"

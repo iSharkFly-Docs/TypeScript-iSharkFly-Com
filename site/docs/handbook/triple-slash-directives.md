@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Triple-Slash Directives"
 description: "How to use triple slash directives in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Triple-Slash Directives.md"

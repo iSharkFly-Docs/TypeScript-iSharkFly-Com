@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Global: Modifying Module"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/templates/global-modifying-module.d.ts.md"
 ---

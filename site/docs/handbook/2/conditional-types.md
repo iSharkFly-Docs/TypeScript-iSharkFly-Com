@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Conditional Types"
 description: "Create types which act like if statements in the type system."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/Conditional Types.md"

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "TypeScript for Functional Programmers"
 description: "Learn TypeScript if you have a background in functional programming"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/get-started/TS for Functional Programmers.md"

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "The TypeScript Handbook"
 description: "Your first step to learn TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/The Handbook.md"

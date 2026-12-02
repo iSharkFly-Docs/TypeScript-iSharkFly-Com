@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "TypeScript for JavaScript Programmers"
 description: "Learn how TypeScript extends JavaScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/get-started/TS for JS Programmers.md"

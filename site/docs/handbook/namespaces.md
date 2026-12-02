@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Namespaces"
 description: "How TypeScript namespaces work"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Namespaces.md"

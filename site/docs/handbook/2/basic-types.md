@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "The Basics"
 description: "Step one in learning TypeScript: The basic types."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Basics.md"

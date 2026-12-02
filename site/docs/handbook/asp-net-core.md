@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "ASP.NET Core"
 description: "Using TypeScript in ASP.NET Core"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/ASP.NET Core.md"

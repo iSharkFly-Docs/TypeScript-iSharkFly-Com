@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Interfaces"
 description: "How to write an interface with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v1/Interfaces.md"

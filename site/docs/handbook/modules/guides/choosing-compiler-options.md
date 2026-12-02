@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Modules - Choosing Compiler Options"
 description: "How to choose compiler options that reflect your module environment"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/modules-reference/guides/Choosing Compiler Options.md"

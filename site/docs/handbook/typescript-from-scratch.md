@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "TypeScript for the New Programmer"
 description: "Learn TypeScript from scratch"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/get-started/TS for the New Programmer.md"

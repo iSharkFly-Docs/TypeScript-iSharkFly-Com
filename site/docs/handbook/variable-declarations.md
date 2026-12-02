@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Variable Declaration"
 description: "How TypeScript handles variable declaration"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Variable Declarations.md"

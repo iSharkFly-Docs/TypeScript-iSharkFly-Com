@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Compiler Options in MSBuild"
 description: "Which compiler options are available in MSBuild projects."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/project-config/Compiler Options in MSBuild.md"

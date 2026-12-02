@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Publishing"
 description: "How to get your d.ts files to users"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Publishing.md"

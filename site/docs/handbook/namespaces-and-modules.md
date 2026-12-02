@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Namespaces and Modules"
 description: "How to organize code in TypeScript via modules or namespaces"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Namespaces and Modules.md"
