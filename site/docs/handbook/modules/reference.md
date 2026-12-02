@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Modules - Reference"
 description: "Module syntax and compiler options reference"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/modules-reference/Reference.md"

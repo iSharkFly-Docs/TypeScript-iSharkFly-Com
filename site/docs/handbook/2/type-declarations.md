@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Type Declarations"
 description: "How TypeScript provides types for un-typed JavaScript."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Declarations.md"

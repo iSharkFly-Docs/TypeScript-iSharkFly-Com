@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Utility Types"
 description: "Types which are globally included in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Utility Types.md"

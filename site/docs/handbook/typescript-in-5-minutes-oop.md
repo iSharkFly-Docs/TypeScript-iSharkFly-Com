@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "TypeScript for Java/C# Programmers"
 description: "Learn TypeScript if you have a background in object-oriented languages"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/get-started/TS for OOPers.md"

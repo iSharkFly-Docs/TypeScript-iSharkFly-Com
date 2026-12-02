@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "JSX"
 description: "Using JSX with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/JSX.md"

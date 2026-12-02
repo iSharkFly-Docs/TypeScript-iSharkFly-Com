@@ -1,5 +1,6 @@
 // Imports the official TypeScript documentation from a checkout of
-// https://github.com/microsoft/TypeScript-website into site/docs/, converting
+// https://github.com/microsoft/TypeScript-website into site/docs/ (Chinese site, marked
+// untranslated) and site/en/docs/ (English site), converting
 // typescriptlang.org-specific Markdown (twoslash code samples, site links) to VitePress Markdown.
 // The English text is copied as is (no translation).
 //
@@ -18,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 
 const SITE_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(SITE_DIR, 'site', 'docs');
+const EN_OUT_DIR = path.join(SITE_DIR, 'site', 'en', 'docs');
 const ASSET_DIR = path.join(SITE_DIR, 'site', 'public', 'docs', '_assets');
 const NAV_FILE =path.join(SITE_DIR, 'scripts', 'nav.json');
 const UPSTREAM_FILE = path.join(SITE_DIR, 'scripts', 'upstream.json');
@@ -202,6 +204,22 @@ function convertPage(page) {
   return `${fm.join('\n')}\n${head}${body.replace(/^\n+/, '')}`;
 }
 
+// Same idea as Angular-iSharkFly-Com's scripts/sync-zh.mjs: Simplified Chinese is served from
+// the site root, English from /en/. There are no translations yet, so the Chinese pages carry
+// `untranslated: true` (see .vitepress/theme/components/UntranslatedNotice.vue).
+function markUntranslated(text) {
+  return text.replace(/^---\n/, '---\nuntranslated: true\n');
+}
+
+function moveLinksUnderEnglish(text) {
+  return text.replace(/(\]\(|\bhref=["'])\/docs\/(?!_assets\/)/g, '$1/en/docs/');
+}
+
+function write(file, text) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, text);
+}
+
 // ---------------------------------------------------------------------------
 // Navigation parsing (a tolerant reader for the object literal in the nav script)
 // ---------------------------------------------------------------------------
@@ -315,10 +333,14 @@ function main() {
 
   fs.rmSync(OUT_DIR, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
   fs.rmSync(ASSET_DIR, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
+  fs.rmSync(EN_OUT_DIR, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
   for (const page of pages.values()) {
-    const out = path.join(OUT_DIR, ...page.route.replace(/^\/docs\//, '').split('/')) + '.md';
-    fs.mkdirSync(path.dirname(out), { recursive: true });
-    fs.writeFileSync(out, convertPage(page));
+    const rel = page.route.replace(/^\/docs\//, '').split('/');
+    const text = convertPage(page);
+    // Chinese site (root): the English text, flagged so the page shows the "untranslated" notice.
+    write(path.join(OUT_DIR, ...rel) + '.md', markUntranslated(text));
+    // English site (/en/): same text, with page links kept under /en/.
+    write(path.join(EN_OUT_DIR, ...rel) + '.md', moveLinksUnderEnglish(text));
   }
   for (const [source, rel] of copiedAssets) {
     const out = path.join(ASSET_DIR, ...rel.split('/'));

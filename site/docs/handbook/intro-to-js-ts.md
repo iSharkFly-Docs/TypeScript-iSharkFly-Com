@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "JS Projects Utilizing TypeScript"
 description: "How to add type checking to JavaScript files using TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/javascript/Intro to JS with TS.md"

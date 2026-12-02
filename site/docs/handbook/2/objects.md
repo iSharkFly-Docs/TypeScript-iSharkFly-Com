@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Object Types"
 description: "How TypeScript describes the shapes of JavaScript objects."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Object Types.md"

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Iterators and Generators"
 description: "How Iterators and Generators work in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Iterators and Generators.md"

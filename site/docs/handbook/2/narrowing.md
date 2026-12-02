@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Narrowing"
 description: "Understand how TypeScript uses JavaScript knowledge to reduce the amount of type syntax in your projects."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Narrowing.md"

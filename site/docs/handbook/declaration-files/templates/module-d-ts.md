@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Modules .d.ts"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/templates/module.d.ts.md"
 ---

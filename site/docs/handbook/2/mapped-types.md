@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Mapped Types"
 description: "Generating types by re-using an existing type."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/Mapped Types.md"

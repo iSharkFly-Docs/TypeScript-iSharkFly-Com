@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Migrating from JavaScript"
 description: "How to migrate from JavaScript to TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/Migrating from JavaScript.md"

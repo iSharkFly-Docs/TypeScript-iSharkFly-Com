@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Indexed Access Types"
 description: "Using Type['a'] syntax to access a subset of a type."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/Indexed Access Types.md"

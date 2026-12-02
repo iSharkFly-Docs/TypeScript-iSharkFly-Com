@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Modules"
 description: "How JavaScript handles communicating across file boundaries."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Modules.md"

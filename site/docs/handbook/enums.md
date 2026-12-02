@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Enums"
 description: "How TypeScript enums work"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Enums.md"

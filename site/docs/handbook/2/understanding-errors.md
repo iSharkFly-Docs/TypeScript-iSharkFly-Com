@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Understanding Errors"
 description: "How to read TypeScript errors."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Understanding Errors.md"

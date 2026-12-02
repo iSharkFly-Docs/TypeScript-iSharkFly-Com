@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Modules - Theory"
 description: "How TypeScript models JavaScript modules"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/modules-reference/Theory.md"

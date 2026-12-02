@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Generics"
 description: "Introduction to TypeScript and Generics"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v1/Generics.md"

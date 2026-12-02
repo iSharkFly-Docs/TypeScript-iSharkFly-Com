@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Creating .d.ts Files from .js files"
 description: "How to add d.ts generation to JavaScript projects"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/javascript/Creating DTS files From JS.md"

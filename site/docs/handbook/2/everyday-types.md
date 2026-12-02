@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Everyday Types"
 description: "The language primitives."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Everyday Types.md"

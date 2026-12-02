@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "JSDoc Reference"
 description: "What JSDoc does TypeScript-powered JavaScript support?"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/javascript/JSDoc Reference.md"

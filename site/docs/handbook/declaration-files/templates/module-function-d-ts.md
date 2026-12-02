@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Module: Function"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/templates/module-function.d.ts.md"
 ---

@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Type Compatibility"
 description: "How type-checking works in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Type Compatibility.md"

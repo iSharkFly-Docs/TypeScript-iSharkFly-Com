@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Creating Types from Types"
 description: "An overview of the ways in which you can create more types from existing types."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/_Creating Types from Types.md"

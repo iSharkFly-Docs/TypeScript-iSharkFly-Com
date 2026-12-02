@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Literal Types"
 description: "Using literal types with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v1/Literal Types.md"

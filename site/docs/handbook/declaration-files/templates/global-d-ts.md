@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Global .d.ts"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/templates/global.d.ts.md"
 ---

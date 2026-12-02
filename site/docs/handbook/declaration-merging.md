@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Declaration Merging"
 description: "How merging namespaces and interfaces works"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Declaration Merging.md"

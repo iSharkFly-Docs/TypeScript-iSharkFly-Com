@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Integrating with Build Tools"
 description: "How to use TypeScript with other build tools"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/project-config/Integrating with Build Tools.md"

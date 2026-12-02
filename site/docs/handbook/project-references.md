@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Project References"
 description: "How to split up a large TypeScript project"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/project-config/Project References.md"

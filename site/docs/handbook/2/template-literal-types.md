@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Template Literal Types"
 description: "Generating mapping types which change properties via template literal strings."
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v2/Type Manipulation/Template Literal Types.md"

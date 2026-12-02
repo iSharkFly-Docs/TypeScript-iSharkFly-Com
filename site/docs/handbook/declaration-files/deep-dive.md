@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Deep Dive"
 description: "How do d.ts files work, a deep dive"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Deep Dive.md"

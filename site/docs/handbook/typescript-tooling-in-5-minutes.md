@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "TypeScript Tooling in 5 minutes"
 description: "A tutorial to understand how to create a small website with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/tutorials/TypeScript Tooling in 5 minutes.md"

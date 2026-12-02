@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "What is a tsconfig.json"
 description: "Learn about how a TSConfig works"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/project-config/tsconfig.json.md"

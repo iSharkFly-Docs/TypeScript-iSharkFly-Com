@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Module: Class"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/templates/module-class.d.ts.md"
 ---

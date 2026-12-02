@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Unions and Intersection Types"
 description: "How to use unions and intersection types in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/handbook-v1/Unions and Intersections.md"

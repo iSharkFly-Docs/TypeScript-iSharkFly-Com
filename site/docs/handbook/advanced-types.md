@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Advanced Types"
 description: "Advanced concepts around types in TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Advanced Types.md"

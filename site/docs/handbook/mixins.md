@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Mixins"
 description: "Using the mixin pattern with TypeScript"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/reference/Mixins.md"

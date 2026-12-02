@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Library Structures"
 description: "How to structure your d.ts files"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/Library Structures.md"

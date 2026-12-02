@@ -1,4 +1,5 @@
 ---
+untranslated: true
 title: "Global: Plugin"
 upstream: "https://github.com/microsoft/TypeScript-website/blob/v2/packages/documentation/copy/en/declaration-files/templates/global-plugin.d.ts.md"
 ---
