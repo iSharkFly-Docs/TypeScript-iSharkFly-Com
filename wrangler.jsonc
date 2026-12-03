@@ -12,6 +12,9 @@
   },
   // 允许 PR / 分支通过 versions upload 生成 Preview URL
   "preview_urls": true,
+  // `wrangler preview`（新版 Previews）要求存在 previews 块，可以为空；
+  // assets、兼容性设置等仍沿用顶层配置
+  "previews": {},
 
   "observability": {
     "enabled": false,
